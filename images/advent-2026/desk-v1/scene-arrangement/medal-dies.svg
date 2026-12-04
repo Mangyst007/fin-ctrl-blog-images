@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="88" viewBox="0 0 280 88">
+  <defs>
+    <linearGradient id="brass" x2=".28" y2="1">
+      <stop stop-color="#fcce82"/><stop offset=".4" stop-color="#e9b469"/><stop offset=".76" stop-color="#ce9147"/><stop offset="1" stop-color="#dea758"/>
+    </linearGradient>
+    <g id="dies">
+      <text x="70" y="63" text-anchor="middle" font-family="Georgia,serif" font-size="58" font-weight="bold" textLength="125" lengthAdjust="spacingAndGlyphs">2026</text>
+      <path transform="translate(152.8 -16.6) scale(2.1)" fill-rule="evenodd" d="M24.6842 19.7874V36.4048C22.0122 36.278 19.8492 35.39 18.3223 34.1215C16.7955 32.5993 16.0321 30.5697 16.0321 28.1596C16.0321 25.6225 16.7955 23.7198 18.3223 22.1976C19.8492 20.6754 22.0122 19.9143 24.6842 19.7874ZM36.39 22.0707C37.9169 23.5929 38.6803 25.4957 38.6803 28.0327C38.6803 30.5697 37.9169 32.4725 36.39 33.8678C34.7359 35.39 32.7002 36.1511 30.0282 36.278V19.6606C32.7002 19.7874 34.8632 20.5485 36.39 22.0707ZM14.1235 37.2928C16.7955 39.703 20.2309 40.8446 24.557 40.9715V44.3964H30.0282V41.0983C34.4815 40.9715 37.9169 39.703 40.4616 37.4196C43.0064 35.1363 44.2787 31.9651 44.2787 28.1596C44.2787 24.2272 43.0064 21.1828 40.4616 18.8995C37.7896 16.4893 34.3542 15.3476 30.0282 15.2208V12.0495H24.557V15.0939C20.2309 15.2208 16.6683 16.4893 14.1235 18.7726C11.5788 21.0559 10.3064 24.2272 10.3064 28.0327C10.3064 31.9651 11.5788 35.0095 14.1235 37.2928Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#dies" transform="translate(2.3 4.1)" fill="#693e19" stroke="#693e19" stroke-width="1.7"/>
+  <use xlink:href="#dies" transform="translate(-1.4 -1.6)" fill="#f9d192" stroke="#f9d192" stroke-width="1.35"/>
+  <use xlink:href="#dies" fill="url(#brass)"/>
+</svg>
