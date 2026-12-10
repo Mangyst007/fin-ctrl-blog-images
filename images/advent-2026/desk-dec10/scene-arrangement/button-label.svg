@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="44" viewBox="0 0 80 44">
+  <style>
+    #pressed:target ~ path { fill: #743326; }
+    :is(#outline, #paper):target ~ path { fill: none; }
+    :is(#shade, #paper-shade):target ~ path { fill: #21130e; fill-opacity: .18; }
+    :is(#paper, #paper-shade):target ~ path { stroke: #885f44; }
+  </style>
+  <g id="pressed"/><g id="outline"/><g id="shade"/><g id="paper"/><g id="paper-shade"/>
+  <path d="M12 1H68 Q68 5 72 5 H74 Q74 10 79 10 V34 Q74 34 74 39 H72 Q68 39 68 43 H12 Q12 39 8 39 H6 Q6 34 1 34 V10 Q6 10 6 5 H8 Q12 5 12 1Z"
+        stroke="#dfc299" stroke-width="1.5" stroke-linejoin="round" fill="#873d2c"/>
+</svg>
